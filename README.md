@@ -1,8 +1,8 @@
 # Abhay Raj Singh Portfolio
 
-Static GitHub Pages portfolio for [Abhay Raj Singh](https://github.com/Abby263).
+Static GitHub Pages portfolio for [Abhay Raj Singh](https://github.com/abhayraj-ai).
 
-Live site: [https://abby263.github.io](https://abby263.github.io)
+Live site: [https://abhayraj-ai.github.io](https://abhayraj-ai.github.io)
 
 ## Structure
 
