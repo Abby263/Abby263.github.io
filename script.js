@@ -168,3 +168,18 @@ if (graph && log) {
     schedule();
   }
 }
+
+// Rail navigation: mark the section being read.
+const navLinks = [...document.querySelectorAll(".rail-nav a")];
+const sections = navLinks.map((link) => document.getElementById(link.dataset.section)).filter(Boolean);
+if (sections.length && "IntersectionObserver" in window) {
+  const setCurrent = (id) => navLinks.forEach((link) => link.setAttribute("aria-current", String(link.dataset.section === id)));
+  const spy = new IntersectionObserver(
+    (entries) => {
+      const visible = entries.filter((entry) => entry.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top);
+      if (visible[0]) setCurrent(visible[0].target.id);
+    },
+    { rootMargin: "-20% 0px -65% 0px" },
+  );
+  sections.forEach((section) => spy.observe(section));
+}

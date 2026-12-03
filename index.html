@@ -4,63 +4,59 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Abhay Raj Singh · Generative AI Architect</title>
-    <meta name="description" content="Abhay Raj Singh designs and ships production agentic AI systems: multi-agent workflows, agentic RAG, document intelligence and real-time voice. 9+ years in ML. Toronto, Canada.">
+    <meta name="description" content="Abhay Raj Singh, Generative AI architect in Toronto. 9+ years in ML; designs LangGraph multi-agent systems, agentic RAG and real-time voice AI that run in production on AWS and Azure.">
     <meta name="theme-color" content="#f6f7f4" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="#0d1015" media="(prefers-color-scheme: dark)">
     <meta property="og:title" content="Abhay Raj Singh · Generative AI Architect">
-    <meta property="og:description" content="Production agent systems, agentic RAG and ML platforms. 9+ years. Toronto, Canada.">
+    <meta property="og:description" content="Production multi-agent systems, agentic RAG and real-time voice AI. 9+ years in ML. Toronto.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://abhayraj-ai.github.io/">
-    <link rel="preload" href="fonts/plex-sans.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="fonts/plex-sans.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
-    <a class="skip" href="#main">Skip to content</a>
+    <a class="skip" href="#content">Skip to content</a>
 
-    <header class="site-header">
-      <div class="wrap header-inner">
-        <a class="brand" href="#top" aria-label="Abhay Raj Singh, home">
-          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
-            <circle cx="7" cy="16" r="3.2" />
-            <circle cx="25" cy="7" r="3.2" />
-            <circle cx="25" cy="25" r="3.2" />
-            <path d="M10 15 22 8.4M10 17l12 6.6" />
-          </svg>
-          <span>Abhay Raj Singh</span>
-        </a>
-        <nav aria-label="Sections">
-          <a href="#systems">Systems</a>
-          <a href="#projects">Projects</a>
-          <a href="#stack">Stack</a>
-          <a href="#contact">Contact</a>
-          <a class="nav-resume" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
-        </nav>
-      </div>
-    </header>
-
-    <main id="main">
-      <section class="hero wrap" id="top" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="hero-role">Generative AI Architect · Toronto</p>
-          <h1 id="hero-title">I design agent systems that hold up in production.</h1>
-          <p class="hero-lede">
-            Nine years building machine learning, the last few on multi-agent workflows, agentic RAG and real-time voice.
-            The work runs on queues, GPUs and review screens, with evaluations deciding what ships.
+    <div class="layout wrap">
+      <header class="rail">
+        <div class="rail-top">
+          <a class="brand" href="#top" aria-label="Back to top">
+            <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+              <circle cx="7" cy="16" r="3.2" />
+              <circle cx="25" cy="7" r="3.2" />
+              <circle cx="25" cy="25" r="3.2" />
+              <path d="M10 15 22 8.4M10 17l12 6.6" />
+            </svg>
+          </a>
+          <h1 id="top">Abhay Raj Singh</h1>
+          <p class="rail-role">Generative AI Architect · Toronto</p>
+          <p class="rail-lede">
+            I design multi-agent systems that hold up in production: LangGraph on AWS and Azure, agentic RAG, real-time voice.
+            Nine years in machine learning.
           </p>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#systems">See the systems</a>
-            <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
-            <a class="btn btn-quiet" href="https://github.com/abhayraj-ai">GitHub</a>
-            <a class="btn btn-quiet" href="https://www.linkedin.com/in/abhay263/">LinkedIn</a>
-          </div>
-          <dl class="hero-facts">
-            <div><dt>In production</dt><dd>LangGraph agents on AWS and Azure</dd></div>
-            <div><dt>Shipped</dt><dd>Document intelligence, reconciliation, voice avatars</dd></div>
-            <div><dt>Open source</dt><dd>12+ agent apps, most with live demos</dd></div>
-          </dl>
+
+          <nav class="rail-nav" aria-label="Sections">
+            <a href="#systems" data-section="systems">Production systems</a>
+            <a href="#experience" data-section="experience">Experience</a>
+            <a href="#projects" data-section="projects">Open source</a>
+            <a href="#stack" data-section="stack">Stack</a>
+          </nav>
         </div>
 
+        <div class="rail-bottom">
+          <div class="rail-actions">
+            <a class="btn btn-primary" href="mailto:raj.abhay6@gmail.com">Email me</a>
+            <a class="btn" href="resume.pdf" target="_blank" rel="noopener">Resume</a>
+          </div>
+          <ul class="socials" aria-label="Elsewhere">
+            <li><a href="https://github.com/abhayraj-ai">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/abhay263/">LinkedIn</a></li>
+          </ul>
+        </div>
+      </header>
+
+      <main class="content" id="content">
         <figure class="trace-card" aria-labelledby="trace-caption">
           <div class="trace-head">
             <span class="trace-dot" aria-hidden="true"></span>
@@ -68,7 +64,7 @@
             <button class="trace-toggle" type="button" id="trace-toggle" aria-pressed="false">Pause</button>
           </div>
           <svg class="graph" id="graph" viewBox="0 0 520 250" role="img" aria-labelledby="graph-title">
-            <title id="graph-title">An agent graph: request, planner, retrieval and tool agents, human review, then response</title>
+            <title id="graph-title">An agent graph: request, planner, retrieval and tool agents, human review</title>
             <g class="edges">
               <path id="e-in" d="M70 125 H138" />
               <path id="e-ret" d="M218 125 C 250 125, 250 62, 282 62" />
@@ -82,310 +78,310 @@
               <g class="node" data-node="plan" transform="translate(178 125)"><rect x="-40" y="-20" width="80" height="40" rx="9" /><text y="4">planner</text></g>
               <g class="node" data-node="ret" transform="translate(322 62)"><rect x="-40" y="-20" width="80" height="40" rx="9" /><text y="4">retrieve</text></g>
               <g class="node" data-node="tool" transform="translate(322 188)"><rect x="-40" y="-20" width="80" height="40" rx="9" /><text y="4">tools</text></g>
-              <g class="node node-review" data-node="rev" transform="translate(450 125)"><rect x="-40" y="-20" width="80" height="40" rx="9" /><text y="4">review</text></g>
+              <g class="node" data-node="rev" transform="translate(450 125)"><rect x="-40" y="-20" width="80" height="40" rx="9" /><text y="4">review</text></g>
             </g>
             <circle class="packet" id="packet" r="4.5" cx="-20" cy="-20" />
           </svg>
           <ol class="trace-log mono" id="trace-log" aria-live="off"></ol>
           <figcaption id="trace-caption">
-            A replay of the shape these systems share: plan, fetch, act, then a person or an evaluator approves before anything ships.
+            The shape my production systems share, replayed: plan, retrieve, act, then a reviewer or an evaluator approves before anything ships.
           </figcaption>
         </figure>
-      </section>
 
-      <section class="section wrap" id="systems" aria-labelledby="systems-title">
-        <header class="section-head">
-          <h2 id="systems-title">Production systems</h2>
-          <p>Client work, described by what it does rather than who it was for. Numbers are from production.</p>
-        </header>
+        <dl class="proof">
+          <div><dt>Years in ML</dt><dd>9+</dd></div>
+          <div><dt>Manual effort removed from a financial close</dt><dd>80%</dd></div>
+          <div><dt>AI apps open-sourced, most live</dt><dd>14</dd></div>
+        </dl>
 
-        <article class="system">
-          <div class="system-main">
-            <h3>Multi-agent financial reconciliation</h3>
-            <p>
-              A global healthcare data company closed thousands of event programs by hand. Four LangGraph agents now ingest,
-              read, reconcile against 100+ business rules and report, with reviewers approving exceptions in a Next.js console.
+        <section class="section" id="systems" aria-labelledby="systems-title">
+          <h2 class="section-title" id="systems-title">Production systems</h2>
+          <p class="section-intro">
+            Client work, so no code or client names. Each entry says what I owned, how quality was measured and, where one exists,
+            a public rebuild you can run.
+          </p>
+
+          <article class="case">
+            <header class="case-head">
+              <h3>Multi-agent financial reconciliation</h3>
+              <p class="case-meta">Healthcare data services · Azure</p>
+            </header>
+            <p class="case-summary">
+              Thousands of event programs were closed by hand against Salesforce and SQL records. Four LangGraph agents now ingest,
+              read receipts, reconcile against 100+ business rules and report, with reviewers approving exceptions in a Next.js console.
             </p>
             <ul class="pipeline" aria-label="Pipeline">
-              <li>Salesforce + SQL ingest</li>
+              <li>Ingest</li>
               <li>Multimodal OCR</li>
               <li>Rule reconciliation</li>
               <li>Human review</li>
               <li>Reporting</li>
             </ul>
-            <p class="system-notes">
-              Cron coordinator → Azure Service Bus → KEDA workers scaling from zero to ~50 parallel jobs. Dead-letter queues,
-              per-program isolation and versioned pipelines for safe rule upgrades. Reviewer feedback becomes golden datasets and
-              LangSmith prompt versions behind precision/recall promotion gates.
-            </p>
-          </div>
-          <dl class="metrics">
-            <div><dt>Manual effort</dt><dd>−80%</dd></div>
-            <div><dt>Rule-match accuracy</dt><dd>92%+</dd></div>
-            <div><dt>Close timeline</dt><dd>−60%</dd></div>
-            <div><dt>Issue triage time</dt><dd>−70%</dd></div>
-          </dl>
-        </article>
+            <dl class="case-facts">
+              <div><dt>My role</dt><dd>Designed and deployed the agent system, scaling fabric, review console and evaluation flywheel.</dd></div>
+              <div><dt>Architecture</dt><dd>Cron coordinator → Azure Service Bus → KEDA workers from zero to ~50 parallel jobs; dead-letter queues, per-program isolation, versioned pipelines.</dd></div>
+              <div><dt>Evaluation</dt><dd>Reviewer feedback becomes golden datasets and LangSmith prompt versions, promoted only past precision, recall and F1 gates.</dd></div>
+            </dl>
+            <dl class="metrics">
+              <div><dt>Manual effort</dt><dd>−80%</dd></div>
+              <div><dt>Rule-match accuracy</dt><dd>92%+</dd></div>
+              <div><dt>Close timeline</dt><dd>−60%</dd></div>
+              <div><dt>Triage time</dt><dd>−70%</dd></div>
+            </dl>
+            <p class="case-rebuild">Public rebuild: <a href="https://whatsapp-invoice-assistant.vercel.app/">WhatsApp invoice assistant</a>, the same extract → approve → query loop on receipts.</p>
+          </article>
 
-        <article class="system">
-          <div class="system-main">
-            <h3>Clinical protocol intelligence &amp; agentic search</h3>
-            <p>
-              Study protocols arrive as long, dense PDFs. A GPU document pipeline turns them into section-aware markdown, tables and
-              bounding boxes; LLM schema extraction adds confidence scores and citations; reviewers approve every field in a
-              side-by-side PDF view before it is indexed.
+          <article class="case">
+            <header class="case-head">
+              <h3>Clinical protocol intelligence &amp; agentic search</h3>
+              <p class="case-meta">Life sciences · AWS · multi-tenant</p>
+            </header>
+            <p class="case-summary">
+              Study protocols are long, dense PDFs. A GPU document pipeline turns them into section-aware markdown, tables and
+              bounding boxes; schema extraction adds confidence and citations; reviewers approve each field beside the source page
+              before it is searchable.
             </p>
             <ul class="pipeline" aria-label="Pipeline">
               <li>GPU layout parsing</li>
               <li>Schema extraction</li>
-              <li>Field-level review</li>
-              <li>OpenSearch index</li>
+              <li>Field review</li>
+              <li>OpenSearch</li>
               <li>Agentic RAG</li>
             </ul>
-            <p class="system-notes">
-              Multi-tenant on AWS: EKS, Aurora, OpenSearch tenant isolation, EventBridge/SQS, Kong and LiteLLM in front of Bedrock.
-              Approved intelligence leaves through APIs, webhooks and an MCP server. LangSmith and Datadog for traces; LLM-as-judge
-              and human feedback for evaluation.
-            </p>
-          </div>
-          <dl class="metrics">
-            <div><dt>Every field</dt><dd>Cited</dd></div>
-            <div><dt>Tenancy</dt><dd>Isolated</dd></div>
-            <div><dt>Interfaces</dt><dd>API · MCP</dd></div>
-            <div><dt>Model access</dt><dd>Gateway</dd></div>
-          </dl>
-        </article>
+            <dl class="case-facts">
+              <div><dt>My role</dt><dd>Architected the platform: document pipeline, review experience, agentic search and the multi-tenant AWS design.</dd></div>
+              <div><dt>Architecture</dt><dd>EKS, ECS GPU auto-scaling, Aurora, OpenSearch tenant isolation, EventBridge/SQS; Kong and LiteLLM in front of Bedrock. Output via APIs, webhooks and MCP.</dd></div>
+              <div><dt>Evaluation</dt><dd>Every field traceable to its source; LLM-as-judge plus human feedback in a prompt-iteration loop; LangSmith and Datadog in production.</dd></div>
+            </dl>
+          </article>
 
-        <article class="system">
-          <div class="system-main">
-            <h3>Real-time virtual nurse avatar</h3>
-            <p>
-              A bedside companion that listens, classifies each request as clinical or environmental, and routes it to a prioritised
-              queue in a virtual command center, answering through a streaming 3D avatar.
+          <article class="case">
+            <header class="case-head">
+              <h3>Real-time virtual nurse avatar</h3>
+              <p class="case-meta">Healthcare · OCI · NVIDIA stack</p>
+            </header>
+            <p class="case-summary">
+              A bedside companion that listens, classifies each request as clinical or environmental, places it in a prioritised
+              command-center queue, and answers through a streaming 3D avatar.
             </p>
             <ul class="pipeline" aria-label="Pipeline">
               <li>RIVA ASR</li>
-              <li>Intent &amp; slot LLM</li>
+              <li>Intent &amp; slots</li>
               <li>NeMo Guardrails</li>
               <li>Priority queue</li>
-              <li>ACE avatar + TTS</li>
+              <li>ACE avatar</li>
             </ul>
-            <p class="system-notes">
-              ASR tuned for ward noise with word boosting for medical terms. Input and output rails for safety. NVIDIA NIMs and ACE
-              orchestrated end to end, containerised on OCI for low-latency inference; role-based queue UI for staff.
-            </p>
+            <dl class="case-facts">
+              <div><dt>My role</dt><dd>Built the speech pipeline and LLM intent layer; led the avatar interface and NIM + ACE orchestration.</dd></div>
+              <div><dt>Architecture</dt><dd>ASR tuned for ward noise with medical word boosting; containerised on OCI for low-latency inference; RBAC queue UI for staff.</dd></div>
+              <div><dt>Safety</dt><dd>Input and output rails on every turn; each request is classified as clinical or environmental before it is routed to staff.</dd></div>
+            </dl>
+            <p class="case-rebuild">Public rebuild: <a href="https://github.com/abhayraj-ai/realtime-voice-ai-avatar">real-time voice avatar</a> with voice activity detection, streaming TTS and phoneme lip-sync.</p>
+          </article>
+
+          <details class="more-cases">
+            <summary>Earlier production work</summary>
+            <ul>
+              <li><strong>Edge computer vision for restaurant capacity.</strong> Multi-camera DeepStream pipeline with RT-DETR and tracking on Jetson; pruned and quantised to run within 20% of a T4.</li>
+              <li><strong>Multi-agent RAG for education analytics.</strong> Analyst, engineer and visualisation agents on Bedrock; the same design built in CrewAI and LangGraph and compared on accuracy, cost and tokens.</li>
+              <li><strong>Demand forecasting for quick-service restaurants.</strong> Seasonality-aware forecasts and marketing scenarios to cut waste while meeting demand.</li>
+            </ul>
+          </details>
+        </section>
+
+        <section class="section" id="experience" aria-labelledby="experience-title">
+          <h2 class="section-title" id="experience-title">Experience</h2>
+          <ol class="timeline">
+            <li>
+              <span class="when">2022 – now</span>
+              <div>
+                <h3>Associate Architect, Generative AI</h3>
+                <p class="where">Enterprise AI consultancy · Toronto</p>
+                <p>Architect and lead builds of agent platforms for healthcare and life-sciences clients: the three systems above, plus edge vision and multi-agent RAG.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">2018 – 2022</span>
+              <div>
+                <h3>Associate Technical Architect</h3>
+                <p class="where">Enterprise AI consultancy · Bengaluru</p>
+                <p>Computer vision (detection, segmentation, action recognition, anomaly detection) and demand forecasting, from training to deployment.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">2017 – 2018</span>
+              <div>
+                <h3>Analyst</h3>
+                <p class="where">Ugam Solutions, a Merkle company · Bengaluru</p>
+                <p>Analytics and machine learning on retail and e-commerce data.</p>
+              </div>
+            </li>
+            <li>
+              <span class="when">2013 – 2017</span>
+              <div>
+                <h3>B.Tech, Electrical &amp; Electronics Engineering</h3>
+                <p class="where">Vellore Institute of Technology</p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="section" id="projects" aria-labelledby="projects-title">
+          <h2 class="section-title" id="projects-title">Open source</h2>
+          <p class="section-intro">Built and maintained by me outside the day job. Most run live.</p>
+          <div class="filters" role="group" aria-label="Filter projects">
+            <button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter" data-filter="agents" aria-pressed="false">Agents</button>
+            <button type="button" class="filter" data-filter="platforms" aria-pressed="false">Platforms</button>
+            <button type="button" class="filter" data-filter="voice" aria-pressed="false">Voice &amp; vision</button>
+            <button type="button" class="filter" data-filter="education" aria-pressed="false">Learning</button>
           </div>
-          <dl class="metrics">
-            <div><dt>Latency</dt><dd>Streaming</dd></div>
-            <div><dt>Safety</dt><dd>Rails in/out</dd></div>
-            <div><dt>Speech</dt><dd>Domain-tuned</dd></div>
-            <div><dt>Access</dt><dd>RBAC</dd></div>
+
+          <ul class="projects">
+            <li class="project project-flagship" data-category="platforms agents">
+              <div>
+                <h3><a href="https://abhayraj-agent-studio.vercel.app">Agent Studio</a></h3>
+                <p>One hub for many agents. Each repo exposes its tools over MCP; a LangGraph orchestrator chains them, waits for approval before side effects, and shows every call, hand-off and credit in a live run timeline.</p>
+                <p class="tech">MCP · LangGraph · Next.js · AI Gateway · A2UI</p>
+              </div>
+              <p class="links"><a href="https://abhayraj-agent-studio.vercel.app">Live</a><a href="https://github.com/abhayraj-ai/agent-hub">Code</a></p>
+            </li>
+            <li class="project" data-category="agents">
+              <div>
+                <h3><a href="https://ai-agent-blog-generator-app.vercel.app/">Atlas editorial agent</a></h3>
+                <p>Eight-stage research → outline → draft → review → improve pipeline with human approval gates and persistent skill memory.</p>
+                <p class="tech">LangGraph · DeepAgents · FastAPI</p>
+              </div>
+              <p class="links"><a href="https://ai-agent-blog-generator-app.vercel.app/">Live</a><a href="https://github.com/abhayraj-ai/ai-long-form-writing-agent">Code</a></p>
+            </li>
+            <li class="project" data-category="agents">
+              <div>
+                <h3><a href="https://ai-trip-concierge-agent.vercel.app/">Trip planner agent</a></h3>
+                <p>Tool-first concierge: intent parsing, provider calls, route optimisation and a repair loop before a cited itinerary.</p>
+                <p class="tech">LangGraph · FastAPI · PostgreSQL</p>
+              </div>
+              <p class="links"><a href="https://ai-trip-concierge-agent.vercel.app/">Live</a><a href="https://github.com/abhayraj-ai/ai-trip-planner-agent">Code</a></p>
+            </li>
+            <li class="project" data-category="platforms">
+              <div>
+                <h3><a href="https://whatsapp-invoice-assistant.vercel.app/">WhatsApp invoice assistant</a></h3>
+                <p>Receipts in, structured data out: extraction with human approval, agentic RAG over spend, and invoice generation.</p>
+                <p class="tech">LangGraph · Twilio · pgvector</p>
+              </div>
+              <p class="links"><a href="https://whatsapp-invoice-assistant.vercel.app/">Live</a><a href="https://github.com/abhayraj-ai/whatsapp-invoice-assistant">Code</a></p>
+            </li>
+            <li class="project" data-category="agents">
+              <div>
+                <h3><a href="https://ai-agent-city-game.vercel.app/">AI agent city</a></h3>
+                <p>A playable town where autonomous citizens keep private memory and build relationships through LangGraph exchanges.</p>
+                <p class="tech">LangGraph · WebSocket · Next.js</p>
+              </div>
+              <p class="links"><a href="https://ai-agent-city-game.vercel.app/">Live</a><a href="https://github.com/abhayraj-ai/ai-agent-city-game">Code</a></p>
+            </li>
+            <li class="project" data-category="platforms">
+              <div>
+                <h3><a href="https://product-dev-blueprint.vercel.app/">Product blueprint</a></h3>
+                <p>Pressure-tests an idea, then generates a traceable PRD, SOW, system design and a prompt bundle for coding agents.</p>
+                <p class="tech">DeepAgents · TypeScript</p>
+              </div>
+              <p class="links"><a href="https://product-dev-blueprint.vercel.app/">Live</a><a href="https://github.com/abhayraj-ai/ai-product-blueprint-generator">Code</a></p>
+            </li>
+            <li class="project" data-category="platforms">
+              <div>
+                <h3><a href="https://flowpost.vercel.app/">Flowpost</a></h3>
+                <p>Social content discovery, image generation and cross-channel scheduling, tuned by an engagement feedback loop.</p>
+                <p class="tech">LangGraph · Supabase · Next.js</p>
+              </div>
+              <p class="links"><a href="https://flowpost.vercel.app/">Live</a><a href="https://github.com/abhayraj-ai/ai-social-media-automation">Code</a></p>
+            </li>
+            <li class="project" data-category="platforms">
+              <div>
+                <h3><a href="https://ai-portfolio-agent.vercel.app/">AI portfolio agent</a></h3>
+                <p>Builds a developer portfolio from GitHub and a resume, then drafts READMEs and opens real pull requests.</p>
+                <p class="tech">LangGraph · FastAPI · Next.js</p>
+              </div>
+              <p class="links"><a href="https://ai-portfolio-agent.vercel.app/">Live</a><a href="https://github.com/abhayraj-ai/ai-portfolio-agent">Code</a></p>
+            </li>
+            <li class="project" data-category="voice">
+              <div>
+                <h3><a href="https://github.com/abhayraj-ai/realtime-voice-ai-avatar">Real-time voice avatar</a></h3>
+                <p>A conversational 3D avatar with voice activity detection, streaming text-to-speech and phoneme-based lip-sync.</p>
+                <p class="tech">Realtime speech · TTS · WebGL</p>
+              </div>
+              <p class="links"><a href="https://github.com/abhayraj-ai/realtime-voice-ai-avatar">Code</a></p>
+            </li>
+            <li class="project" data-category="voice">
+              <div>
+                <h3><a href="https://github.com/abhayraj-ai/customer-support-rag-voice-ai-agent">Local RAG voice support agent</a></h3>
+                <p>Speech in, FAISS retrieval over a private knowledge base, speech out, with every model running locally.</p>
+                <p class="tech">LangGraph · FAISS · Ollama · fastrtc</p>
+              </div>
+              <p class="links"><a href="https://github.com/abhayraj-ai/customer-support-rag-voice-ai-agent">Code</a></p>
+            </li>
+            <li class="project" data-category="voice">
+              <div>
+                <h3><a href="https://github.com/abhayraj-ai/digital-human-rag-agent">Digital human agent</a></h3>
+                <p>Generates a talking presenter from a character description and script: local LLM, image generation, TTS and lip-sync.</p>
+                <p class="tech">Stable Diffusion · SadTalker · GFPGAN</p>
+              </div>
+              <p class="links"><a href="https://github.com/abhayraj-ai/digital-human-rag-agent">Code</a></p>
+            </li>
+            <li class="project" data-category="platforms">
+              <div>
+                <h3><a href="https://github.com/abhayraj-ai/ai-document-report-generator">Docugen</a></h3>
+                <p>Turns a research question into a report, deck or manuscript through deep search and conditional agent routing.</p>
+                <p class="tech">LangGraph · FastAPI · Langfuse</p>
+              </div>
+              <p class="links"><a href="https://github.com/abhayraj-ai/ai-document-report-generator">Code</a></p>
+            </li>
+            <li class="project" data-category="agents">
+              <div>
+                <h3><a href="https://github.com/abhayraj-ai/ai-personal-assistant-multi-agent">OmniAssist</a></h3>
+                <p>A supervisor agent delegating email, calendar, Slack, research and document RAG to specialised sub-agents.</p>
+                <p class="tech">LangGraph · ChromaDB · LangSmith</p>
+              </div>
+              <p class="links"><a href="https://github.com/abhayraj-ai/ai-personal-assistant-multi-agent">Code</a></p>
+            </li>
+            <li class="project" data-category="education">
+              <div>
+                <h3><a href="https://ml-interview-roadmap.vercel.app/">ML interview roadmap</a></h3>
+                <p>A 133-day path through ML, GenAI, LLMOps and system design, with an AI tutor for chat and realtime voice practice.</p>
+                <p class="tech">Next.js · Supabase · OpenAI Realtime</p>
+              </div>
+              <p class="links"><a href="https://ml-interview-roadmap.vercel.app/">Live</a><a href="https://github.com/abhayraj-ai/ml-interview-roadmap">Code</a></p>
+            </li>
+          </ul>
+        </section>
+
+        <section class="section" id="stack" aria-labelledby="stack-title">
+          <h2 class="section-title" id="stack-title">Stack</h2>
+          <p class="section-intro">What I reach for at each layer, all of it used in the systems above.</p>
+          <dl class="stack">
+            <div><dt>Orchestration</dt><dd>LangGraph, DeepAgents, CrewAI, MCP, A2A, human-in-the-loop interrupts</dd></div>
+            <div><dt>Retrieval</dt><dd>Agentic RAG, OpenSearch, pgvector, Qdrant, Neo4j</dd></div>
+            <div><dt>Models</dt><dd>Bedrock, Azure AI Foundry, LiteLLM; PyTorch, Hugging Face</dd></div>
+            <div><dt>Speech &amp; vision</dt><dd>NVIDIA RIVA, ACE, NIMs, DeepStream, Triton, Jetson</dd></div>
+            <div><dt>Runtime</dt><dd>AWS EKS/ECS GPU, Azure Container Apps + KEDA, Service Bus, SQS, Terraform</dd></div>
+            <div><dt>Quality</dt><dd>LangSmith, Datadog, LLM-as-judge, golden datasets, NeMo Guardrails</dd></div>
+            <div><dt>Product</dt><dd>Python, FastAPI, TypeScript, Next.js, Supabase</dd></div>
           </dl>
-        </article>
-      </section>
+        </section>
 
-      <section class="section wrap" id="projects" aria-labelledby="projects-title">
-        <header class="section-head">
-          <h2 id="projects-title">Open-source projects</h2>
-          <p>Built outside the day job. Most run live; all have code.</p>
-        </header>
-        <div class="filters" role="group" aria-label="Filter projects">
-          <button type="button" class="filter" data-filter="all" aria-pressed="true">All</button>
-          <button type="button" class="filter" data-filter="agents" aria-pressed="false">Agents</button>
-          <button type="button" class="filter" data-filter="platforms" aria-pressed="false">Platforms</button>
-          <button type="button" class="filter" data-filter="voice" aria-pressed="false">Voice &amp; vision</button>
-          <button type="button" class="filter" data-filter="education" aria-pressed="false">Learning</button>
-        </div>
+        <section class="contact" id="contact" aria-labelledby="contact-title">
+          <h2 id="contact-title">Building an agent that has to work on Monday morning?</h2>
+          <p>I'm glad to talk about agent platforms, applied GenAI and ML system design.</p>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:raj.abhay6@gmail.com">raj.abhay6@gmail.com</a>
+            <a class="btn" href="https://www.linkedin.com/in/abhay263/">LinkedIn</a>
+          </div>
+        </section>
 
-        <div class="projects">
-          <article class="project project-wide" data-category="platforms agents">
-            <div class="project-body">
-              <h3>Agent Studio</h3>
-              <p>
-                One hub for many agents. Each repo exposes its tools over MCP; a LangGraph orchestrator chains them, pauses for
-                approval before side effects, and shows every call, hand-off and credit in a live run timeline.
-              </p>
-              <p class="tech">MCP · LangGraph · Next.js · AI Gateway · A2UI</p>
-            </div>
-            <div class="project-links">
-              <a href="https://abhayraj-agent-studio.vercel.app">Live</a>
-              <a href="https://github.com/abhayraj-ai/agent-hub">Code</a>
-            </div>
-          </article>
-
-          <article class="project" data-category="agents">
-            <div class="project-body">
-              <h3>Atlas editorial agent</h3>
-              <p>Eight-stage research → outline → draft → review → improve pipeline with human approval gates and persistent skill memory.</p>
-              <p class="tech">LangGraph · DeepAgents · FastAPI</p>
-            </div>
-            <div class="project-links">
-              <a href="https://ai-agent-blog-generator-app.vercel.app/">Live</a>
-              <a href="https://github.com/abhayraj-ai/ai-long-form-writing-agent">Code</a>
-            </div>
-          </article>
-
-          <article class="project" data-category="agents">
-            <div class="project-body">
-              <h3>Trip planner agent</h3>
-              <p>Tool-first concierge: intent parsing, provider calls, route optimisation and a repair loop before a cited itinerary.</p>
-              <p class="tech">LangGraph · FastAPI · PostgreSQL</p>
-            </div>
-            <div class="project-links">
-              <a href="https://ai-trip-concierge-agent.vercel.app/">Live</a>
-              <a href="https://github.com/abhayraj-ai/ai-trip-planner-agent">Code</a>
-            </div>
-          </article>
-
-          <article class="project" data-category="agents">
-            <div class="project-body">
-              <h3>AI agent city</h3>
-              <p>A playable town where autonomous citizens keep private memory and build relationships through LangGraph exchanges.</p>
-              <p class="tech">LangGraph · WebSocket · Next.js</p>
-            </div>
-            <div class="project-links">
-              <a href="https://ai-agent-city-game.vercel.app/">Live</a>
-              <a href="https://github.com/abhayraj-ai/ai-agent-city-game">Code</a>
-            </div>
-          </article>
-
-          <article class="project" data-category="platforms">
-            <div class="project-body">
-              <h3>WhatsApp invoice assistant</h3>
-              <p>Receipts in, structured data out: extraction with human approval, agentic RAG over spend, and invoice generation.</p>
-              <p class="tech">Flask · Twilio · pgvector</p>
-            </div>
-            <div class="project-links">
-              <a href="https://whatsapp-invoice-assistant.vercel.app/">Live</a>
-              <a href="https://github.com/abhayraj-ai/whatsapp-invoice-assistant">Code</a>
-            </div>
-          </article>
-
-          <article class="project" data-category="platforms">
-            <div class="project-body">
-              <h3>Flowpost</h3>
-              <p>Social content discovery, image generation and cross-channel scheduling, tuned by an engagement feedback loop.</p>
-              <p class="tech">LangGraph · Supabase · Next.js</p>
-            </div>
-            <div class="project-links">
-              <a href="https://flowpost.vercel.app/">Live</a>
-              <a href="https://github.com/abhayraj-ai/ai-social-media-automation">Code</a>
-            </div>
-          </article>
-
-          <article class="project" data-category="platforms">
-            <div class="project-body">
-              <h3>Product blueprint</h3>
-              <p>Pressure-tests an idea, then generates a traceable PRD, SOW, system design and a prompt bundle for coding agents.</p>
-              <p class="tech">DeepAgents · TypeScript</p>
-            </div>
-            <div class="project-links">
-              <a href="https://product-dev-blueprint.vercel.app/">Live</a>
-              <a href="https://github.com/abhayraj-ai/ai-product-blueprint-generator">Code</a>
-            </div>
-          </article>
-
-          <article class="project" data-category="platforms">
-            <div class="project-body">
-              <h3>AI portfolio agent</h3>
-              <p>Builds a developer portfolio from GitHub and a resume, then drafts READMEs and opens real pull requests.</p>
-              <p class="tech">LangGraph · FastAPI · Next.js</p>
-            </div>
-            <div class="project-links">
-              <a href="https://ai-portfolio-agent.vercel.app/">Live</a>
-              <a href="https://github.com/abhayraj-ai/ai-portfolio-agent">Code</a>
-            </div>
-          </article>
-
-          <article class="project" data-category="platforms">
-            <div class="project-body">
-              <h3>Docugen</h3>
-              <p>Turns a research question into a report, deck or manuscript through deep search and conditional agent routing.</p>
-              <p class="tech">LangGraph · FastAPI · Langfuse</p>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/abhayraj-ai/ai-document-report-generator">Code</a>
-            </div>
-          </article>
-
-          <article class="project" data-category="agents">
-            <div class="project-body">
-              <h3>OmniAssist</h3>
-              <p>A supervisor agent delegating email, calendar, Slack, research and document RAG to specialised sub-agents.</p>
-              <p class="tech">LangGraph · ChromaDB · LangSmith</p>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/abhayraj-ai/ai-personal-assistant-multi-agent">Code</a>
-            </div>
-          </article>
-
-          <article class="project" data-category="voice">
-            <div class="project-body">
-              <h3>Local RAG voice support agent</h3>
-              <p>Speech in, FAISS retrieval over a private knowledge base, speech out, with every model running locally.</p>
-              <p class="tech">LangGraph · FAISS · Ollama · fastrtc</p>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/abhayraj-ai/customer-support-rag-voice-ai-agent">Code</a>
-            </div>
-          </article>
-
-          <article class="project" data-category="voice">
-            <div class="project-body">
-              <h3>Digital human agent</h3>
-              <p>Generates a talking presenter from a character description and script: local LLM, image generation, TTS and lip-sync.</p>
-              <p class="tech">Stable Diffusion · SadTalker · GFPGAN</p>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/abhayraj-ai/digital-human-rag-agent">Code</a>
-            </div>
-          </article>
-
-          <article class="project" data-category="education">
-            <div class="project-body">
-              <h3>ML interview roadmap</h3>
-              <p>A 133-day path through ML, GenAI, LLMOps and system design, with an AI tutor for chat and realtime voice practice.</p>
-              <p class="tech">Next.js · Supabase · OpenAI Realtime</p>
-            </div>
-            <div class="project-links">
-              <a href="https://ml-interview-roadmap.vercel.app/">Live</a>
-              <a href="https://github.com/abhayraj-ai/ml-interview-roadmap">Code</a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="section wrap" id="stack" aria-labelledby="stack-title">
-        <header class="section-head">
-          <h2 id="stack-title">The stack, layer by layer</h2>
-          <p>What I reach for at each layer of an AI system, from the model up to the person approving its output.</p>
-        </header>
-        <div class="stack">
-          <div class="layer"><h3>Interfaces</h3><p>Next.js, React, review consoles, streaming chat and voice UIs, MCP servers, webhooks</p></div>
-          <div class="layer"><h3>Orchestration</h3><p>LangGraph, DeepAgents, LangChain, CrewAI, A2A, human-in-the-loop interrupts, tool calling</p></div>
-          <div class="layer"><h3>Retrieval &amp; memory</h3><p>Agentic RAG, OpenSearch, pgvector, Qdrant, Pinecone, Neo4j, short- and long-term agent memory</p></div>
-          <div class="layer"><h3>Models</h3><p>Claude, GPT, Gemini, Llama via Bedrock, Azure AI Foundry and LiteLLM; PyTorch, Hugging Face, fine-tuning</p></div>
-          <div class="layer"><h3>Speech &amp; vision</h3><p>NVIDIA RIVA, ACE, NIMs, DeepStream, Whisper, document layout models, object detection on Jetson</p></div>
-          <div class="layer"><h3>Runtime</h3><p>AWS EKS/ECS GPU, Azure Container Apps + KEDA, Service Bus, SQS, Docker, Terraform, GitHub Actions</p></div>
-          <div class="layer"><h3>Quality</h3><p>LangSmith, Datadog, Langfuse, LLM-as-judge, golden datasets, NeMo Guardrails, promotion gates</p></div>
-        </div>
-      </section>
-
-      <section class="contact wrap" id="contact" aria-labelledby="contact-title">
-        <h2 id="contact-title">Building an agent that has to work on Monday morning?</h2>
-        <p>I'm glad to talk about agent platforms, applied GenAI and ML system design.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="mailto:raj.abhay6@gmail.com">raj.abhay6@gmail.com</a>
-          <a class="btn" href="https://www.linkedin.com/in/abhay263/">LinkedIn</a>
-          <a class="btn" href="https://github.com/abhayraj-ai">GitHub</a>
-        </div>
-      </section>
-    </main>
-
-    <footer class="site-footer wrap">
-      <span>Abhay Raj Singh, Toronto</span>
-      <span>Updated December 2026</span>
-    </footer>
+        <footer class="site-footer">
+          <span>Abhay Raj Singh, Toronto</span>
+          <span>Updated December 2026</span>
+        </footer>
+      </main>
+    </div>
 
     <script src="script.js" defer></script>
   </body>
