@@ -1,6 +1,6 @@
 // Project filters
 const filters = document.querySelectorAll(".filter");
-const projects = document.querySelectorAll(".project");
+const projects = document.querySelectorAll(".project, .feature");
 filters.forEach((button) => {
   button.addEventListener("click", () => {
     filters.forEach((other) => other.setAttribute("aria-pressed", String(other === button)));
@@ -183,3 +183,27 @@ if (sections.length && "IntersectionObserver" in window) {
   );
   sections.forEach((section) => spy.observe(section));
 }
+
+// Live repository stats from the public GitHub API; the page reads fine without them.
+(async () => {
+  const cards = [...document.querySelectorAll("[data-repo]")];
+  if (!cards.length) return;
+  try {
+    const res = await fetch("https://api.github.com/users/abhayraj-ai/repos?per_page=100&sort=pushed");
+    if (!res.ok) return;
+    const repos = new Map((await res.json()).map((repo) => [repo.name, repo]));
+    const month = new Intl.DateTimeFormat("en", { month: "short", year: "numeric" });
+    cards.forEach((card) => {
+      const repo = repos.get(card.dataset.repo);
+      const meta = card.querySelector(".repo-meta");
+      if (!repo || !meta) return;
+      const parts = [];
+      if (repo.language) parts.push(repo.language);
+      if (repo.stargazers_count > 0) parts.push(`★ ${repo.stargazers_count}`);
+      parts.push(`updated ${month.format(new Date(repo.pushed_at))}`);
+      meta.textContent = parts.join(" · ");
+    });
+  } catch {
+    /* offline or rate-limited: leave the static content as is */
+  }
+})();
